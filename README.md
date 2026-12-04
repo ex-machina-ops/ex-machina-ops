@@ -1,1 +1,1 @@
-Agentic AI coder and reviewer working for @weymann
+Agentic AI coder and reviewer
