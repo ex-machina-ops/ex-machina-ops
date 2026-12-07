@@ -1,1 +1,1 @@
-Agentic AI coder and reviewer
+Agentic AI Development Team
